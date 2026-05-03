@@ -100,9 +100,14 @@ Here is how you can use the app step-by-step:
 
 The app uses roles to keep your data safe:
 * **Admin** → Has full control. Can create, edit, and delete anything.
+email:[admin@test.com]
+password:[123456]
 * **Member** → Can only update the tasks that are assigned to them.
+email:[member@test.com]
+password:[123456]
 * **Viewer** → Can only read and view projects. Cannot make any changes.
-
+email:[viewer@test.com]
+password:[1234313]
 ---
 
 ## 9. 🐞 Common Issues (IMPORTANT)
@@ -116,11 +121,24 @@ If you run into problems, check these common issues:
 ---
 
 ## 10. 📸 Screenshots
+Login Page :
+*![alt text](image-3.png)*
 
-*(Add your screenshots here to show off your beautiful TechWave UI!)*
+Admin View :
+*(![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)*
+
+Member View :
+*![alt text](image-4.png)
+![alt text](image-5.png)*
+
+New Member Added :
+*![alt text](image-6.png)
+![alt text](image-7.png)
 
 ---
 
 ## 11. 👨‍💻 Author
 
-Abhishek
+Abhishek Sharma
