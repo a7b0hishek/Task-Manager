@@ -79,7 +79,7 @@ PORT=5555
 
 **Frontend `.env` file:**
 ```env
-VITE_API_URL=http://localhost:5555/api
+VITE_API_URL=http://localhost:5174/api
 ```
 
 ---
