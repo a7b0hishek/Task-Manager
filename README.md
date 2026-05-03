@@ -1,7 +1,7 @@
-# 🎯 TechWave
+# 🎯 Task Manager
 
 ## 1. 📖 Project Overview
-TechWave is a full-stack task management web application. It helps teams organize their work by allowing them to create projects, assign tasks, and track progress. The app ensures that only the right people can edit or delete tasks using a secure role-based access system.
+Task Manager is a full-stack task management web application. It helps teams organize their work by allowing them to create projects, assign tasks, and track progress. The app ensures that only the right people can edit or delete tasks using a secure role-based access system.
 
 ---
 
